@@ -227,3 +227,6 @@ Cargo.lock
 # .pnp.*
 
 # End of https://www.toptal.com/developers/gitignore/api/rust,node,nextjs,react,yarn
+# wallet keypairs
+*wallet*.json
+*keypair*.json
